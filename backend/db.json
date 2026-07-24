@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "id": 1784860659795,
+      "username": "budi",
+      "password": "$2b$10$6q2uB5SjxXf9Io0IcNxrAuTm.QulGYhCkyNjOhwOcDV3aFAUOLLcu"
+    },
+    {
+      "id": 1784867496190,
+      "username": "fubaaiy",
+      "password": "$2b$10$1q1o83Ew.XUiq8MqQol.fO0RMrz3HurQ6xuZk2u2wmkspDip6gUYe"
+    }
+  ],
+  "groups": [
+    {
+      "id": 1784868191390,
+      "name": "Yogyakarta",
+      "ownerId": 1784867496190,
+      "members": [
+        "Kayla",
+        "Davina",
+        "Dinda"
+      ],
+      "expenses": [
+        {
+          "id": 1784868233186,
+          "description": "Makan Malam",
+          "amount": 500000,
+          "paidBy": "Kayla",
+          "splitBetween": [
+            "Davina",
+            "Dinda"
+          ]
+        }
+      ]
+    }
+  ]
+}
